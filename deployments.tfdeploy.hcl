@@ -8,7 +8,7 @@ identity_token "aws" {
 deployment "development" {
   inputs = {
     cluster_name        = "stacks-demo"
-    kubernetes_version  = "1.30"
+    kubernetes_version  = "1.36"
     region              = "us-east-2"
     role_arn            = "arn:aws:iam::267316525787:role/stacks-sarah-test-org-steve-learning"
     identity_token      = identity_token.aws.jwt
