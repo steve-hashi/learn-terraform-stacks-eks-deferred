@@ -23,3 +23,13 @@ component "kube" {
     kubernetes = provider.kubernetes.main
   }
 }
+
+output "cluster_url" {
+  type  = string
+  value = component.cluster.cluster_url
+}
+
+output "cluster_ca" {
+  type  = string
+  value = component.cluster.cluster_ca
+}
